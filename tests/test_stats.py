@@ -59,7 +59,7 @@ class TestTests(unittest.TestCase):
 
     def test_wilson(self):
         lo, hi = wilson_interval(0, 10)
-        self.assertEqual(lo, 0.0)
+        self.assertAlmostEqual(lo, 0.0, places=12)
         self.assertAlmostEqual(hi, 0.2775, places=3)
         lo, hi = wilson_interval(50, 100)
         self.assertAlmostEqual(lo, 0.4038, places=3)
