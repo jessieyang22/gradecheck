@@ -19,7 +19,7 @@ cd gradecheck
 pip install -e .
 ```
 
-You can also skip the install and run `python3 -m gradecheck` from the folder. It needs Python 3.9 or newer.
+You can also skip the install and run `python3 -m gradecheck` from the folder. It needs Python 3.10 or newer.
 
 ## Quick start
 
